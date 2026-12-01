@@ -45,7 +45,7 @@ jobs:
       EXPECTED_SKIPS: "19"
       CI_EXPECTED_SKIPS: "0"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install MoonBit toolchain (latest)
         run: |
@@ -181,7 +181,7 @@ jobs:
     if: github.ref_type == 'tag' || (github.event_name == 'workflow_dispatch' && inputs.publish)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: What triggered this publish
         env:
